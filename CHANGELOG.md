@@ -4,6 +4,24 @@ All notable changes to the LLM Wiki extension are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-08-23
+
+### Changed
+
+- Bumped `extension.version` to `1.0.1` and `requires.speckit_version` to `>=1.0.0`
+  to reflect compatibility with spec-kit 1.0 (skills-based Copilot integration).
+- Documented both invocation styles (dot and hyphen) in README. spec-kit 1.0
+  Copilot integration defaults to skills layout, so users typically type
+  `/speckit-wiki-init`, `/speckit-wiki-ingest`, etc. Hooks still reference
+  `speckit.wiki.ingest` because HookExecutor resolves by canonical ID.
+
+### Notes
+
+- spec-kit 1.0's Copilot integration auto-generates skills under
+  `.github/skills/speckit-wiki-<cmd>/SKILL.md` from the `provides.commands`
+  entries in `extension.yml`. No `provides.skills` block is needed; declaring
+  one would be a non-schema field and may be rejected by future CLI versions.
+
 ## [1.0.0] - 2026-07-03
 
 ### Added

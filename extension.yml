@@ -3,7 +3,7 @@ schema_version: "1.0"
 extension:
   id: wiki
   name: "LLM Wiki"
-  version: "1.0.0"
+  version: "1.0.1"
   description: "LLM-maintained compounding project wiki: source ingestion, cited answers, and consistency linting"
   category: "docs"
   effect: "read-write"
@@ -13,7 +13,7 @@ extension:
   homepage: https://github.com/formin/spec-kit-wiki
 
 requires:
-  speckit_version: ">=0.2.0"
+  speckit_version: ">=1.0.0"
 
 provides:
   commands:

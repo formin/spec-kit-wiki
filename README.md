@@ -19,6 +19,26 @@ with Karpathy or GitHub.
 > rejected alternatives, constraints that will bite again, verified external
 > facts, and what each feature's research taught. Run both.
 
+## Invocation
+
+Throughout this README the slash-command form is shown with **dots**
+(`/speckit.wiki.init`, `/speckit.wiki.ingest`, …) — that is the canonical
+command ID spec-kit uses everywhere (manifests, hooks, presets). How you
+**type** it depends on your AI agent integration:
+
+| Agent integration       | Invocation style           | Example                |
+|-------------------------|----------------------------|------------------------|
+| GitHub Copilot (skills) | `/speckit-<stem>` (hyphen) | `/speckit-wiki-init`   |
+| GitHub Copilot (legacy) | `/speckit.<stem>` (dot)    | `/speckit.wiki.init`   |
+| Claude Code             | `/speckit:<stem>`          | `/speckit:wiki.init`   |
+| Codex / Command Code    | `$speckit-<stem>`          | `$speckit-wiki-init`   |
+| Pi / Oh My Pi           | `/speckit.<stem>` (dot)    | `/speckit.wiki.init`   |
+
+Since spec-kit 1.0, GitHub Copilot defaults to the **skills** layout
+(`.github/skills/speckit-wiki-<cmd>/SKILL.md`), so `/speckit-wiki-init`
+is the form most users will actually type. The dot form still resolves
+to the same command via the registered command alias.
+
 ## Why
 
 Spec Kit produces knowledge constantly — `research.md` findings, plan
